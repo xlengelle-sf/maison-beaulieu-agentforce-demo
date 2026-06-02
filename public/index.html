@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maison Beaulieu — L'Élégance à la Française</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" href="/assets/icon-round-sm.png">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header id="brand-header">
+    <div class="header-left">
+      <span class="header-icon" title="Search">☰</span>
+    </div>
+    <img src="/assets/logo.png" alt="Maison Beaulieu" class="header-logo">
+    <div class="header-right">
+      <span class="header-icon header-account" id="header-account" title="Account" onclick="showAccountToast()">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0112 0v1"/></svg>
+      </span>
+      <span class="header-icon header-basket" id="header-basket" title="Shopping Bag" onclick="showBasketToast()">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 6h12l1 14H5L6 6z"/><path d="M9 6V4a3 3 0 016 0v2"/></svg>
+        <span class="basket-count" id="basket-count">0</span>
+      </span>
+    </div>
+  </header>
+
+  <!-- HERO STATE (welcome) -->
+  <section id="welcome-state" class="page-state active">
+    <div class="hero-bg" style="background-image:url('/assets/AdobeStock_438935828.jpeg')"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-welcome">Welcome</p>
+      <p class="hero-sub">Let your personal shopper guide you<br>through a bespoke experience.</p>
+    </div>
+  </section>
+
+  <!-- LOADING STATE -->
+  <section id="loading-state" class="page-state">
+    <div class="hero-bg loading-bg" style="background-image:url('/assets/AdobeStock_199939020.jpeg')"></div>
+    <div class="hero-overlay light-overlay"></div>
+    <div class="hero-content">
+      <img src="/assets/icon-round.png" alt="" class="loading-icon">
+      <p class="loading-text">Curating <em>suggestions</em></p>
+      <div class="loading-dots"><span></span><span></span><span></span></div>
+    </div>
+  </section>
+
+  <!-- RECOMMENDATION STATE -->
+  <section id="recommendation-state" class="page-state">
+    <div class="hero-bg" style="background-image:url('/assets/AdobeStock_603539712.jpeg')"></div>
+    <div class="hero-overlay dark-overlay"></div>
+    <div class="hero-content">
+      <button class="reset-btn light" onclick="resetToWelcome()">✕</button>
+      <div class="reco-ornament">✦</div>
+      <p id="reco-text" class="reco-text"></p>
+      <div class="reco-ornament">✦</div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS STATE -->
+  <section id="products-state" class="page-state">
+    <button class="reset-btn dark" onclick="resetToWelcome()">✕</button>
+    <div class="products-wrapper">
+      <div id="product-grid" class="product-grid"></div>
+    </div>
+  </section>
+
+  <!-- PRODUCT DETAIL OVERLAY -->
+  <div id="product-detail" class="product-detail hidden">
+    <button class="detail-close" onclick="closeDetail()">✕</button>
+    <div class="detail-inner">
+      <img id="detail-img" src="" alt="">
+      <div class="detail-info">
+        <p class="detail-category" id="detail-category"></p>
+        <h2 class="detail-name" id="detail-name"></h2>
+        <p class="detail-price" id="detail-price"></p>
+        <p class="detail-desc" id="detail-desc"></p>
+        <div class="detail-actions">
+          <button class="btn-primary">Add to Bag</button>
+          <button class="btn-secondary">♡ Wishlist</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- COMPARISON OVERLAY (same style as product detail) -->
+  <div id="comparison-overlay" class="product-detail hidden">
+    <button class="detail-close" onclick="closeComparison()">✕</button>
+    <div class="comparison-detail-inner">
+      <div class="compare-product-col">
+        <img id="compare-img-1" src="" alt="">
+        <div class="compare-product-meta">
+          <p class="detail-category" id="compare-cat-1"></p>
+          <h2 class="detail-name" id="compare-name-1"></h2>
+          <p class="detail-price" id="compare-price-1"></p>
+        </div>
+      </div>
+      <div class="compare-narrative-col">
+        <div class="compare-narrative-header">✦ Comparison ✦</div>
+        <p class="compare-narrative-text" id="compare-narrative"></p>
+        <div class="compare-badge">
+          <span class="sf-dot"></span> Powered by <strong>Salesforce Agentforce</strong>
+        </div>
+      </div>
+      <div class="compare-product-col">
+        <img id="compare-img-2" src="" alt="">
+        <div class="compare-product-meta">
+          <p class="detail-category" id="compare-cat-2"></p>
+          <h2 class="detail-name" id="compare-name-2"></h2>
+          <p class="detail-price" id="compare-price-2"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CHAT PANEL -->
+  <div id="chat-panel">
+    <div id="chat-history" class="chat-history"></div>
+    <div class="chat-input-row">
+      <button class="chat-plus">+</button>
+      <input type="text" id="chat-input" placeholder="Tell me what you are looking for..." autocomplete="off">
+      <button id="chat-send" onclick="sendMessage()">→</button>
+    </div>
+  </div>
+
+  <!-- SOURCE INDICATOR -->
+  <div id="source-indicator" class="source-indicator hidden"></div>
+
+  <!-- CUSTOMER CARE OVERLAY -->
+  <div id="care-overlay" class="product-detail hidden">
+    <button class="detail-close" onclick="closeCare()">✕</button>
+    <div class="care-inner">
+      <div class="care-header">
+        <div class="reco-ornament">✦</div>
+        <h2 class="care-title">Customer Care</h2>
+        <p class="care-subtitle">We are here to assist you</p>
+        <div class="reco-ornament">✦</div>
+      </div>
+      <div id="care-messages" class="care-messages"></div>
+      <div id="care-confirmation" class="care-confirmation hidden">
+        <div class="care-confirm-icon">✓</div>
+        <p class="care-confirm-title">Your request has been registered</p>
+        <p class="care-confirm-case" id="care-case-number"></p>
+        <p class="care-confirm-email" id="care-email-sent"></p>
+        <div class="care-confirm-badge">
+          <span class="sf-dot"></span> Case created in <strong>Salesforce</strong> via <strong>Agentforce</strong>
+        </div>
+      </div>
+      <div class="care-input-row" id="care-input-row">
+        <input type="text" id="care-input" placeholder="Describe your concern..." autocomplete="off">
+        <button id="care-send" onclick="sendCareMessage()">→</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

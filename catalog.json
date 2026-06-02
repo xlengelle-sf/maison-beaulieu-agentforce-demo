@@ -1,0 +1,695 @@
+[
+  {
+    "name": "Robe Soiree Etoilee",
+    "code": "MB-WD-001",
+    "category": "Womens Ready-to-Wear",
+    "description": "Robe longue en soie duchesse bleu nuit ornee de broderies etoilees en fil d or. Coupe pres du corps avec traine legere.",
+    "shortDescription": "Robe longue soie duchesse brodee or",
+    "imageUrl": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=800&q=80",
+    "price": 4200
+  },
+  {
+    "name": "Robe Jardin du Luxembourg",
+    "code": "MB-WD-002",
+    "category": "Womens Ready-to-Wear",
+    "description": "Robe midi en crepe de soie imprime floral aquarelle. Col cache-coeur manches trois-quarts volantees.",
+    "shortDescription": "Robe midi crepe soie floral aquarelle",
+    "imageUrl": "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=800&q=80",
+    "price": 2650
+  },
+  {
+    "name": "Manteau Champs-Elysees",
+    "code": "MB-WD-003",
+    "category": "Womens Ready-to-Wear",
+    "description": "Manteau long en cachemire double face creme et camel. Col chale oversize ceinture a nouer.",
+    "shortDescription": "Manteau cachemire double face creme camel",
+    "imageUrl": "https://images.unsplash.com/photo-1539533113208-f6df8cc8b543?w=800&q=80",
+    "price": 4800
+  },
+  {
+    "name": "Veste Biarritz",
+    "code": "MB-WD-004",
+    "category": "Womens Ready-to-Wear",
+    "description": "Veste en tweed boucle rose poudre et dore. Col rond poches plaquees a rabat boutons bijoux dores.",
+    "shortDescription": "Veste tweed boucle rose poudre dore",
+    "imageUrl": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80",
+    "price": 2950
+  },
+  {
+    "name": "Pantalon Trocadero",
+    "code": "MB-WD-005",
+    "category": "Womens Ready-to-Wear",
+    "description": "Pantalon large en crepe de laine noir. Plis creux taille haute ceinture integree.",
+    "shortDescription": "Pantalon large crepe laine noir taille haute",
+    "imageUrl": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800&q=80",
+    "price": 1180
+  },
+  {
+    "name": "Top Seraphine",
+    "code": "MB-WD-006",
+    "category": "Womens Ready-to-Wear",
+    "description": "Top en soie lavee champagne col benitier dos nu drape. L art du draping dans sa forme la plus pure.",
+    "shortDescription": "Top soie lavee champagne col benitier",
+    "imageUrl": "https://images.unsplash.com/photo-1564257631407-4deb1f99d992?w=800&q=80",
+    "price": 890
+  },
+  {
+    "name": "Trench Invalides",
+    "code": "MB-WD-007",
+    "category": "Womens Ready-to-Wear",
+    "description": "Trench-coat en gabardine de coton beige dore. Double boutonnage ceinture nouee col tempete.",
+    "shortDescription": "Trench gabardine beige dore double boutonnage",
+    "imageUrl": "https://images.unsplash.com/photo-1554568218-0f1715e72254?w=800&q=80",
+    "price": 3200
+  },
+  {
+    "name": "Jupe Plissee Opera",
+    "code": "MB-WD-008",
+    "category": "Womens Ready-to-Wear",
+    "description": "Jupe midi plissee en mousseline de soie bleu nuit. Ceinture haute en satin plisse soleil permanent.",
+    "shortDescription": "Jupe midi plissee mousseline soie bleu nuit",
+    "imageUrl": "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=800&q=80",
+    "price": 1580
+  },
+  {
+    "name": "Cardigan Ile Saint-Louis",
+    "code": "MB-WD-009",
+    "category": "Womens Ready-to-Wear",
+    "description": "Cardigan long en cachemire et soie melanges coloris rose ancien. Maille cotelee boutons recouverts de tissu.",
+    "shortDescription": "Cardigan cachemire soie rose ancien",
+    "imageUrl": "https://images.unsplash.com/photo-1578587018452-892bacefd3f2?w=800&q=80",
+    "price": 1750
+  },
+  {
+    "name": "Combinaison Rive Gauche",
+    "code": "MB-WD-010",
+    "category": "Womens Ready-to-Wear",
+    "description": "Combinaison pantalon en crepe de Chine noir. Decollete en V profond ceinture satin jambes fluides.",
+    "shortDescription": "Combinaison crepe de Chine noir V profond",
+    "imageUrl": "https://images.unsplash.com/photo-1509631179647-0177331693ae?w=800&q=80",
+    "price": 2380
+  },
+  {
+    "name": "Blouse Montmartre",
+    "code": "MB-WD-011",
+    "category": "Womens Ready-to-Wear",
+    "description": "Blouse en organza de soie ivoire manches bouffantes col lavalliere. Transparence delicate.",
+    "shortDescription": "Blouse organza soie ivoire col lavalliere",
+    "imageUrl": "https://images.unsplash.com/photo-1551803091-e20673f15770?w=800&q=80",
+    "price": 1120
+  },
+  {
+    "name": "Robe Cocktail Marais",
+    "code": "MB-WD-012",
+    "category": "Womens Ready-to-Wear",
+    "description": "Robe courte en velours de soie noir. Epaules structurees decollete carre. Chic parisien intemporel.",
+    "shortDescription": "Robe courte velours soie noir epaules structurees",
+    "imageUrl": "https://images.unsplash.com/photo-1612336307429-8a898d10e223?w=800&q=80",
+    "price": 1980
+  },
+  {
+    "name": "Cape Normandie",
+    "code": "MB-WD-013",
+    "category": "Womens Ready-to-Wear",
+    "description": "Cape en laine double face bleu marine et creme. Fermoir broche dore. Silhouette spectaculaire.",
+    "shortDescription": "Cape laine double face bleu marine creme",
+    "imageUrl": "https://images.unsplash.com/photo-1578632292335-df3abbb0d586?w=800&q=80",
+    "price": 3600
+  },
+  {
+    "name": "Chemisier Palais-Royal",
+    "code": "MB-WD-014",
+    "category": "Womens Ready-to-Wear",
+    "description": "Chemisier en satin de soie creme boutonnage nacre. Col classique poignets mousquetaires. Tombe impeccable.",
+    "shortDescription": "Chemisier satin soie creme nacre",
+    "imageUrl": "https://images.unsplash.com/photo-1598554747436-c9293d6a588f?w=800&q=80",
+    "price": 780
+  },
+  {
+    "name": "Blazer Haussmann",
+    "code": "MB-MM-001",
+    "category": "Mens Ready-to-Wear",
+    "description": "Blazer structure en laine vierge bleu marine doublure soie imprimee. Boutons nacre veritable. Quintessence du style parisien.",
+    "shortDescription": "Blazer laine vierge bleu marine nacre",
+    "imageUrl": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=800&q=80",
+    "price": 2850
+  },
+  {
+    "name": "Costume Opera",
+    "code": "MB-MM-002",
+    "category": "Mens Ready-to-Wear",
+    "description": "Costume trois pieces en laine et mohair anthracite. Coupe ajustee contemporaine gilet croise pantalon fusele.",
+    "shortDescription": "Costume 3 pieces laine mohair anthracite",
+    "imageUrl": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=800&q=80",
+    "price": 3900
+  },
+  {
+    "name": "Chemise Saint-Honore",
+    "code": "MB-MM-003",
+    "category": "Mens Ready-to-Wear",
+    "description": "Chemise en popeline de coton Sea Island 170/2 col francais boutons nacre. La plus belle popeline du monde.",
+    "shortDescription": "Chemise popeline Sea Island col francais",
+    "imageUrl": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=800&q=80",
+    "price": 680
+  },
+  {
+    "name": "Pull Marin Saint-Malo",
+    "code": "MB-MM-004",
+    "category": "Mens Ready-to-Wear",
+    "description": "Pull col roule en cachemire 6 fils bleu marine. Maille jersey ultrafine. Le luxe de la simplicite.",
+    "shortDescription": "Pull col roule cachemire 6 fils marine",
+    "imageUrl": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800&q=80",
+    "price": 1450
+  },
+  {
+    "name": "Polo Longchamp",
+    "code": "MB-MM-005",
+    "category": "Mens Ready-to-Wear",
+    "description": "Polo en pique de coton mercerise bleu ciel col souple boutons nacre. Le polo parfait pour un week-end raffine.",
+    "shortDescription": "Polo pique coton mercerise bleu ciel",
+    "imageUrl": "https://images.unsplash.com/photo-1586363104862-3a5e2ab60d99?w=800&q=80",
+    "price": 480
+  },
+  {
+    "name": "Bermuda Cannes",
+    "code": "MB-MM-006",
+    "category": "Mens Ready-to-Wear",
+    "description": "Bermuda en lin lave beige coupe decontractee ajustee. Ceinture integree en gros-grain. La Riviera dans un vetement.",
+    "shortDescription": "Bermuda lin lave beige Riviera",
+    "imageUrl": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=800&q=80",
+    "price": 580
+  },
+  {
+    "name": "Pardessus Austerlitz",
+    "code": "MB-MM-007",
+    "category": "Mens Ready-to-Wear",
+    "description": "Pardessus long en drap de laine cachemire gris chine. Col crante boutonnage dissimule. Allure du gentleman.",
+    "shortDescription": "Pardessus laine cachemire gris chine",
+    "imageUrl": "https://images.unsplash.com/photo-1548624313-0396c75e4b1a?w=800&q=80",
+    "price": 4200
+  },
+  {
+    "name": "Gilet Monceau",
+    "code": "MB-MM-008",
+    "category": "Mens Ready-to-Wear",
+    "description": "Gilet sans manches en laine merinos gris perle dos en soie imprimee. Six boutons en corne veritable.",
+    "shortDescription": "Gilet laine merinos gris perle soie dos",
+    "imageUrl": "https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?w=800&q=80",
+    "price": 780
+  },
+  {
+    "name": "Pantalon Chino Auteuil",
+    "code": "MB-MM-009",
+    "category": "Mens Ready-to-Wear",
+    "description": "Chino en serge de coton stretch beige sable. Coupe slim plis frontaux finitions main.",
+    "shortDescription": "Chino coton stretch beige sable slim",
+    "imageUrl": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800&q=80",
+    "price": 620
+  },
+  {
+    "name": "Veste Saharienne Marrakech",
+    "code": "MB-MM-010",
+    "category": "Mens Ready-to-Wear",
+    "description": "Saharienne en lin lave kaki quatre poches a soufflet. Boutons corozo naturel. L aventure raffinee.",
+    "shortDescription": "Saharienne lin lave kaki poches soufflet",
+    "imageUrl": "https://images.unsplash.com/photo-1560243563-062bfc001d68?w=800&q=80",
+    "price": 1680
+  },
+  {
+    "name": "T-Shirt Essentiel Seine",
+    "code": "MB-MM-011",
+    "category": "Mens Ready-to-Wear",
+    "description": "T-shirt en jersey coton pima 180g col rond roulotte coupe droite blanc optique. La base parfaite elevee au luxe.",
+    "shortDescription": "T-shirt coton pima col rond blanc",
+    "imageUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800&q=80",
+    "price": 280
+  },
+  {
+    "name": "Veste Velours Pigalle",
+    "code": "MB-MM-012",
+    "category": "Mens Ready-to-Wear",
+    "description": "Veste en velours cotele fin bordeaux profond. Coupe decontractee poches plaquees. Elegance decontractee.",
+    "shortDescription": "Veste velours cotele bordeaux decontractee",
+    "imageUrl": "https://images.unsplash.com/photo-1611312449412-6cefac5dc3e4?w=800&q=80",
+    "price": 1890
+  },
+  {
+    "name": "Manteau Croise Vendome",
+    "code": "MB-MM-013",
+    "category": "Mens Ready-to-Wear",
+    "description": "Manteau croise en laine bleu nuit. Double boutonnage col large revers pointes. Le manteau du dandy parisien.",
+    "shortDescription": "Manteau croise laine bleu nuit dandy",
+    "imageUrl": "https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=800&q=80",
+    "price": 3500
+  },
+  {
+    "name": "Chemise Lin Provence",
+    "code": "MB-MM-014",
+    "category": "Mens Ready-to-Wear",
+    "description": "Chemise en lin lave blanc col mao boutons coco. Coupe droite decontractee. L ete du Sud dans un vetement.",
+    "shortDescription": "Chemise lin lave blanc col mao ete",
+    "imageUrl": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=800&q=80",
+    "price": 420
+  },
+  {
+    "name": "Cardigan Maille Bretagne",
+    "code": "MB-MM-015",
+    "category": "Mens Ready-to-Wear",
+    "description": "Cardigan en grosse maille de laine merinos ecru. Boutons en bois naturel poches plaquees. Esprit marin raffine.",
+    "shortDescription": "Cardigan grosse maille laine ecru marin",
+    "imageUrl": "https://images.unsplash.com/photo-1614495039153-e9cd13240469?w=800&q=80",
+    "price": 980
+  },
+  {
+    "name": "Sac Vendome",
+    "code": "MB-BA-001",
+    "category": "Bags",
+    "description": "Sac a main en cuir veau graine bordeaux fermoir metal dore grave MB. Bandouliere chaine doree amovible.",
+    "shortDescription": "Sac cuir veau graine bordeaux dore",
+    "imageUrl": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800&q=80",
+    "price": 3100
+  },
+  {
+    "name": "Pochette Montaigne",
+    "code": "MB-BA-002",
+    "category": "Bags",
+    "description": "Pochette de soiree en cuir exotique noir fermoir bijou serti de cristaux. Chainette doree amovible.",
+    "shortDescription": "Pochette cuir exotique noir cristaux",
+    "imageUrl": "https://images.unsplash.com/photo-1575032617751-6ddec2089882?w=800&q=80",
+    "price": 2400
+  },
+  {
+    "name": "Sac Week-end Deauville",
+    "code": "MB-BA-003",
+    "category": "Bags",
+    "description": "Sac de voyage en toile enduite et cuir pleine fleur cognac. Format cabine compartiment chaussures.",
+    "shortDescription": "Sac voyage toile cuir cognac cabine",
+    "imageUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&q=80",
+    "price": 2200
+  },
+  {
+    "name": "Mini Sac Madeleine",
+    "code": "MB-BA-004",
+    "category": "Bags",
+    "description": "Mini sac en cuir agneau matelasse vert emeraude. Bandouliere chaine et cuir. Format compact precieux.",
+    "shortDescription": "Mini sac agneau matelasse vert emeraude",
+    "imageUrl": "https://images.unsplash.com/photo-1598532163257-ae3c6b2524b6?w=800&q=80",
+    "price": 1850
+  },
+  {
+    "name": "Tote Bag Saint-Germain",
+    "code": "MB-BA-005",
+    "category": "Bags",
+    "description": "Grand cabas en toile lin naturel et cuir gold. Format A4 poches interieures zippees. Chic et pratique.",
+    "shortDescription": "Cabas lin naturel cuir gold format A4",
+    "imageUrl": "https://images.unsplash.com/photo-1591561954557-26941169b49e?w=800&q=80",
+    "price": 1450
+  },
+  {
+    "name": "Sac Cabas Trocadero",
+    "code": "MB-BA-006",
+    "category": "Bags",
+    "description": "Grand cabas structure en cuir graine noir anses cuir tresse. Fermeture magnetique. Le sac de travail ultime.",
+    "shortDescription": "Cabas structure cuir graine noir tresse",
+    "imageUrl": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=800&q=80",
+    "price": 2650
+  },
+  {
+    "name": "Besace Quartier Latin",
+    "code": "MB-BA-007",
+    "category": "Bags",
+    "description": "Besace en cuir souple noisette rabat arrondi fermoir tourniquet dore. Bandouliere cuir et chaine.",
+    "shortDescription": "Besace cuir souple noisette fermoir dore",
+    "imageUrl": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800&q=80",
+    "price": 1950
+  },
+  {
+    "name": "Porte-documents Elysee",
+    "code": "MB-BA-008",
+    "category": "Bags",
+    "description": "Porte-documents en cuir veau lisse noir format A4 double compartiment. Poignees rondes bandouliere amovible.",
+    "shortDescription": "Porte-documents cuir veau noir A4",
+    "imageUrl": "https://images.unsplash.com/photo-1548695607-9c73430ba065?w=800&q=80",
+    "price": 2100
+  },
+  {
+    "name": "Clutch Palais de Tokyo",
+    "code": "MB-BA-009",
+    "category": "Bags",
+    "description": "Pochette rectangulaire en cuir metallise or fermoir aimant invisible. Interieur satin miroir. Accessoire de gala.",
+    "shortDescription": "Clutch cuir metallise or gala",
+    "imageUrl": "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?w=800&q=80",
+    "price": 1380
+  },
+  {
+    "name": "Sac Bucket Montparnasse",
+    "code": "MB-BA-010",
+    "category": "Bags",
+    "description": "Sac seau en cuir lisse camel lien coulissant en cuir tresse. Interieur daim beige. Boheme sophistique.",
+    "shortDescription": "Sac seau cuir lisse camel coulissant",
+    "imageUrl": "https://images.unsplash.com/photo-1559563458-527698bf5295?w=800&q=80",
+    "price": 1680
+  },
+  {
+    "name": "Escarpins Rivoli",
+    "code": "MB-WS-001",
+    "category": "Womens Shoes",
+    "description": "Escarpins en satin ivoire talon sculptural 8cm metal dore. Semelle cuir agneau. Elegance intemporelle.",
+    "shortDescription": "Escarpins satin ivoire talon dore 8cm",
+    "imageUrl": "https://images.unsplash.com/photo-1515347619252-60a4bf4fff4f?w=800&q=80",
+    "price": 1250
+  },
+  {
+    "name": "Sandales Capri",
+    "code": "MB-WS-002",
+    "category": "Womens Shoes",
+    "description": "Sandales a talon bloc 6cm en nappa dore. Brides croisees fermoir cheville metal grave.",
+    "shortDescription": "Sandales nappa dore talon bloc brides",
+    "imageUrl": "https://images.unsplash.com/photo-1603487742131-4160ec999306?w=800&q=80",
+    "price": 980
+  },
+  {
+    "name": "Bottines Pigalle",
+    "code": "MB-WS-003",
+    "category": "Womens Shoes",
+    "description": "Bottines en daim noir talon fin 7cm zip lateral dore. Bout legerement pointu. Indispensable parisien.",
+    "shortDescription": "Bottines daim noir talon fin zip dore",
+    "imageUrl": "https://images.unsplash.com/photo-1605812860427-4024433a70fd?w=800&q=80",
+    "price": 1080
+  },
+  {
+    "name": "Mules Versailles",
+    "code": "MB-WS-004",
+    "category": "Womens Shoes",
+    "description": "Mules talon kitten 5cm satin rose poudre. Noeud sculptural sur le dessus. Raffinement absolu.",
+    "shortDescription": "Mules satin rose poudre noeud sculptural",
+    "imageUrl": "https://images.unsplash.com/photo-1596703263926-eb0762ee17e4?w=800&q=80",
+    "price": 920
+  },
+  {
+    "name": "Ballerines Pont-Neuf",
+    "code": "MB-WS-005",
+    "category": "Womens Shoes",
+    "description": "Ballerines en cuir verni bordeaux bout carre noeud plat gros-grain. Semelle cuir souple.",
+    "shortDescription": "Ballerines cuir verni bordeaux bout carre",
+    "imageUrl": "https://images.unsplash.com/photo-1566150902887-9679ecc155ba?w=800&q=80",
+    "price": 680
+  },
+  {
+    "name": "Espadrilles Saint-Jean-de-Luz",
+    "code": "MB-WS-006",
+    "category": "Womens Shoes",
+    "description": "Espadrilles compensees 7cm en toile rayee marine et ecru. Semelle corde naturelle. Riviera chic.",
+    "shortDescription": "Espadrilles compensees toile rayee marine",
+    "imageUrl": "https://images.unsplash.com/photo-1595341888016-a392ef81b7de?w=800&q=80",
+    "price": 420
+  },
+  {
+    "name": "Mocassins Feminins Tuileries",
+    "code": "MB-WS-007",
+    "category": "Womens Shoes",
+    "description": "Mocassins en cuir souple noir avec mors dore. Semelle fine en cuir. Le classique reinvente au feminin.",
+    "shortDescription": "Mocassins cuir noir mors dore feminin",
+    "imageUrl": "https://images.unsplash.com/photo-1582897085656-c636d006a246?w=800&q=80",
+    "price": 780
+  },
+  {
+    "name": "Mocassins Palais-Royal",
+    "code": "MB-MS-001",
+    "category": "Mens Shoes",
+    "description": "Mocassins en cuir patine cognac cousu Goodyear. Gland cuir tresse semelle cuir Annonay.",
+    "shortDescription": "Mocassins cuir patine cognac Goodyear",
+    "imageUrl": "https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?w=800&q=80",
+    "price": 1150
+  },
+  {
+    "name": "Derby Faubourg",
+    "code": "MB-MS-002",
+    "category": "Mens Shoes",
+    "description": "Derby en cuir lisse noir patine miroir. Construction Goodyear semelle cuir et caoutchouc.",
+    "shortDescription": "Derby cuir noir patine miroir Goodyear",
+    "imageUrl": "https://images.unsplash.com/photo-1533867617858-e7b97e060509?w=800&q=80",
+    "price": 1350
+  },
+  {
+    "name": "Sneakers Jardin des Plantes",
+    "code": "MB-MS-003",
+    "category": "Mens Shoes",
+    "description": "Sneakers basses cuir nappa blanc semelle ton sur ton. Details daim taupe au talon. Monogramme MB discret.",
+    "shortDescription": "Sneakers cuir nappa blanc daim taupe",
+    "imageUrl": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&q=80",
+    "price": 890
+  },
+  {
+    "name": "Boots Chelsea Bastille",
+    "code": "MB-MS-004",
+    "category": "Mens Shoes",
+    "description": "Boots Chelsea en veau velours tabac semelle lug discrete. Tirant arriere cuir. Style rock maitrise.",
+    "shortDescription": "Boots Chelsea veau velours tabac",
+    "imageUrl": "https://images.unsplash.com/photo-1638247025967-b4e38f787b76?w=800&q=80",
+    "price": 1280
+  },
+  {
+    "name": "Richelieu Concorde",
+    "code": "MB-MS-005",
+    "category": "Mens Shoes",
+    "description": "Richelieu en cuir lisse brun cousu Blake. Perforations bout fleuri. Le soulier classique par excellence.",
+    "shortDescription": "Richelieu cuir brun Blake bout fleuri",
+    "imageUrl": "https://images.unsplash.com/photo-1605733160314-4fc7dac4bb16?w=800&q=80",
+    "price": 1180
+  },
+  {
+    "name": "Espadrilles Monaco",
+    "code": "MB-MS-006",
+    "category": "Mens Shoes",
+    "description": "Espadrilles en toile de coton bleu marine semelle corde tresse. Cousues main en Pays Basque. Decontraction estivale.",
+    "shortDescription": "Espadrilles toile marine corde Pays Basque",
+    "imageUrl": "https://images.unsplash.com/photo-1622372738946-62e02505feb3?w=800&q=80",
+    "price": 280
+  },
+  {
+    "name": "Echarpe Tuileries",
+    "code": "MB-AC-001",
+    "category": "Accessories",
+    "description": "Echarpe en cachemire ultrafin tisse en Ecosse motif jacquard exclusif armoiries Maison Beaulieu. 200x70cm.",
+    "shortDescription": "Echarpe cachemire jacquard exclusif",
+    "imageUrl": "https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?w=800&q=80",
+    "price": 890
+  },
+  {
+    "name": "Lunettes Soleil Cote d Azur",
+    "code": "MB-AC-002",
+    "category": "Accessories",
+    "description": "Lunettes de soleil oversize acetate ecaille verres degrades polarises. Monogramme MB or rose.",
+    "shortDescription": "Lunettes oversize acetate ecaille or rose",
+    "imageUrl": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=800&q=80",
+    "price": 620
+  },
+  {
+    "name": "Cravate Concorde",
+    "code": "MB-AC-003",
+    "category": "Accessories",
+    "description": "Cravate en soie tissee a la main motif micro-geometrique bleu et argent. Doublure soie triplure laine.",
+    "shortDescription": "Cravate soie tissee main micro-geometrique",
+    "imageUrl": "https://images.unsplash.com/photo-1598211686290-a8ef209d87c5?w=800&q=80",
+    "price": 320
+  },
+  {
+    "name": "Portefeuille Marais",
+    "code": "MB-AC-004",
+    "category": "Accessories",
+    "description": "Portefeuille long cuir Epsom noir 12 emplacements cartes 2 compartiments billets. Fermoir monogramme.",
+    "shortDescription": "Portefeuille cuir Epsom noir monogramme",
+    "imageUrl": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=800&q=80",
+    "price": 580
+  },
+  {
+    "name": "Montre Eternite",
+    "code": "MB-AC-005",
+    "category": "Accessories",
+    "description": "Montre automatique boitier or rose 36mm cadran nacre blanche bracelet alligator bleu nuit. Mouvement suisse 72h.",
+    "shortDescription": "Montre automatique or rose nacre alligator",
+    "imageUrl": "https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=800&q=80",
+    "price": 8900
+  },
+  {
+    "name": "Ceinture Bastille",
+    "code": "MB-AC-006",
+    "category": "Accessories",
+    "description": "Ceinture cuir box bordeaux boucle rectangulaire palladiee. Reversible cuir noir au dos.",
+    "shortDescription": "Ceinture cuir box bordeaux reversible",
+    "imageUrl": "https://images.unsplash.com/photo-1624222247344-550fb60583dc?w=800&q=80",
+    "price": 520
+  },
+  {
+    "name": "Bracelet Joaillerie Dauphine",
+    "code": "MB-AC-007",
+    "category": "Accessories",
+    "description": "Bracelet manchette vermeil or jaune motif Art Deco geometrique. Fermoir invisible. Piece de joaillerie signee.",
+    "shortDescription": "Bracelet manchette vermeil Art Deco",
+    "imageUrl": "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=800&q=80",
+    "price": 1680
+  },
+  {
+    "name": "Chapeau Panama Biarritz",
+    "code": "MB-AC-008",
+    "category": "Accessories",
+    "description": "Panama paille toquilla tressee main en Equateur ruban gros-grain marine. Protection UV elegante.",
+    "shortDescription": "Panama paille toquilla tresse main marine",
+    "imageUrl": "https://images.unsplash.com/photo-1521369909029-2afed882baee?w=800&q=80",
+    "price": 450
+  },
+  {
+    "name": "Foulard Carre Jardin",
+    "code": "MB-AC-009",
+    "category": "Accessories",
+    "description": "Carre soie 90x90cm imprime exclusif jardin botanique finitions roulottees main. Foulard bandeau ou noue au sac.",
+    "shortDescription": "Carre soie 90cm jardin botanique roulotte",
+    "imageUrl": "https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?w=800&q=80",
+    "price": 420
+  },
+  {
+    "name": "Gants Opera",
+    "code": "MB-AC-010",
+    "category": "Accessories",
+    "description": "Gants longs chevreau glace noir doublure soie. Longueur coude. Le gant de soiree cousu sellier main.",
+    "shortDescription": "Gants chevreau glace noir soie coude",
+    "imageUrl": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80",
+    "price": 680
+  },
+  {
+    "name": "Boutons de Manchette Louvre",
+    "code": "MB-AC-011",
+    "category": "Accessories",
+    "description": "Boutons manchette argent massif 925 cabochon lapis-lazuli. Gravure MB au dos. Ecrin cuir inclus.",
+    "shortDescription": "Boutons manchette argent lapis-lazuli",
+    "imageUrl": "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=800&q=80",
+    "price": 520
+  },
+  {
+    "name": "Etui AirPods Maison Beaulieu",
+    "code": "MB-AC-012",
+    "category": "Accessories",
+    "description": "Etui AirPods Pro cuir Epsom bleu nuit doublure microfibre fermoir pression monogramme MB.",
+    "shortDescription": "Etui AirPods cuir Epsom bleu nuit",
+    "imageUrl": "https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?w=800&q=80",
+    "price": 190
+  },
+  {
+    "name": "Coffret Voyage Nomade",
+    "code": "MB-AC-013",
+    "category": "Accessories",
+    "description": "Trousse toilette cuir graine cognac interieur impermeable. Compartiments modulables miroir amovible. Format avion.",
+    "shortDescription": "Trousse toilette cuir cognac voyage avion",
+    "imageUrl": "https://images.unsplash.com/photo-1581783898377-1c85bf937427?w=800&q=80",
+    "price": 480
+  },
+  {
+    "name": "Noeud Papillon Soie Pigalle",
+    "code": "MB-AC-014",
+    "category": "Accessories",
+    "description": "Noeud papillon en soie tissee bleu nuit a pois blancs. Pre-noue ajustable. Elegance ludique pour soiree.",
+    "shortDescription": "Noeud papillon soie bleu nuit pois blancs",
+    "imageUrl": "https://images.unsplash.com/photo-1598971861713-54ad16a7e72e?w=800&q=80",
+    "price": 220
+  },
+  {
+    "name": "Broche Camelia Or",
+    "code": "MB-AC-015",
+    "category": "Accessories",
+    "description": "Broche en or jaune 18 carats forme camelia email blanc. Fermoir securise. Piece de haute joaillerie Maison Beaulieu.",
+    "shortDescription": "Broche or 18 carats camelia email blanc",
+    "imageUrl": "https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=800&q=80",
+    "price": 3200
+  },
+  {
+    "name": "Nuit Parisienne - EDP 100ml",
+    "code": "MB-PF-001",
+    "category": "Fragrances",
+    "description": "Eau de Parfum 100ml. Bergamote poivre rose. Coeur iris Florence jasmin sambac. Fond santal musc blanc.",
+    "shortDescription": "EDP 100ml iris jasmin santal musc",
+    "imageUrl": "https://images.unsplash.com/photo-1541643600914-78b084683601?w=800&q=80",
+    "price": 280
+  },
+  {
+    "name": "Matin de Soie - EDP 50ml",
+    "code": "MB-PF-002",
+    "category": "Fragrances",
+    "description": "Eau de Parfum 50ml. Mandarine fleur oranger. Coeur rose centifolia pivoine. Fond cachemire bois ambre gris.",
+    "shortDescription": "EDP 50ml mandarine rose pivoine ambre",
+    "imageUrl": "https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?w=800&q=80",
+    "price": 195
+  },
+  {
+    "name": "Cuir et Bois - EDP 100ml",
+    "code": "MB-PF-003",
+    "category": "Fragrances",
+    "description": "Eau de Parfum 100ml. Poivre noir cardamome. Coeur cuir iris. Fond vetiver bois de cedre. Masculin et mysterieux.",
+    "shortDescription": "EDP 100ml cuir vetiver cedre masculin",
+    "imageUrl": "https://images.unsplash.com/photo-1523293182086-7651a899d37f?w=800&q=80",
+    "price": 310
+  },
+  {
+    "name": "Rose Absolue - EDP 75ml",
+    "code": "MB-PF-004",
+    "category": "Fragrances",
+    "description": "Eau de Parfum 75ml. Rose de Grasse absolue centifolia. Coeur peche blanche. Fond musc doux. Feminite pure.",
+    "shortDescription": "EDP 75ml rose Grasse peche musc feminin",
+    "imageUrl": "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=800&q=80",
+    "price": 245
+  },
+  {
+    "name": "Bougie Chateau de Chambord 300g",
+    "code": "MB-HM-001",
+    "category": "Home",
+    "description": "Bougie parfumee 300g cire soja coco meche coton. Notes feu de bois cuir rose de Grasse. Pot verre souffle laiton. 60h.",
+    "shortDescription": "Bougie 300g feu de bois cuir rose verre souffle",
+    "imageUrl": "https://images.unsplash.com/photo-1603006905003-be475563bc59?w=800&q=80",
+    "price": 120
+  },
+  {
+    "name": "Plaid Alpin Mont-Blanc",
+    "code": "MB-HM-002",
+    "category": "Home",
+    "description": "Plaid cachemire baby deux fils 180x140cm ecru. Franges nouees main. Tisse en Ecosse. Luxe du cocooning.",
+    "shortDescription": "Plaid cachemire baby ecru 180x140 Ecosse",
+    "imageUrl": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&q=80",
+    "price": 1850
+  },
+  {
+    "name": "Peignoir Spa Deauville",
+    "code": "MB-HM-003",
+    "category": "Home",
+    "description": "Peignoir eponge coton longues boucles 500g col chale ceinture nouee. Broderie MB ton sur ton.",
+    "shortDescription": "Peignoir eponge coton 500g col chale brode",
+    "imageUrl": "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?w=800&q=80",
+    "price": 380
+  },
+  {
+    "name": "Carnet x Maison Beaulieu",
+    "code": "MB-HM-004",
+    "category": "Home",
+    "description": "Carnet A5 cuir pleine fleur noir 192 pages papier velin ivoire 100g. Tranche doree signet ruban satin.",
+    "shortDescription": "Carnet A5 cuir noir velin tranche doree",
+    "imageUrl": "https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=800&q=80",
+    "price": 145
+  },
+  {
+    "name": "Set de Table Broderie MB",
+    "code": "MB-HM-005",
+    "category": "Home",
+    "description": "Set de table en lin lave naturel avec broderie MB doree. Lot de 2. Finitions roulottees main.",
+    "shortDescription": "Set table lin lave broderie MB doree lot 2",
+    "imageUrl": "https://images.unsplash.com/photo-1616046229478-9901c5536a45?w=800&q=80",
+    "price": 180
+  },
+  {
+    "name": "Coussin Soie Jardin Fleuri",
+    "code": "MB-HM-006",
+    "category": "Home",
+    "description": "Coussin 45x45cm housse en soie imprimee motif jardin fleuri exclusif. Garniture plume oie. Zip invisible.",
+    "shortDescription": "Coussin soie 45cm jardin fleuri plume oie",
+    "imageUrl": "https://images.unsplash.com/photo-1629949009765-40fc74c9ec21?w=800&q=80",
+    "price": 320
+  }
+]

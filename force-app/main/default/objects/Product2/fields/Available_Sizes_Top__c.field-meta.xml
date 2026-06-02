@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Available_Sizes_Top__c</fullName>
+    <label>Available Sizes (Top)</label>
+    <type>Text</type>
+    <length>50</length>
+    <required>false</required>
+    <description>Comma-separated: XS,S,M,L,XL</description>
+</CustomField>

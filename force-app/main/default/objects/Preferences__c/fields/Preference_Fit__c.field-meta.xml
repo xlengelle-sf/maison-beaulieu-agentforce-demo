@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Preference_Fit__c</fullName>
+    <label>Preferred Fit</label>
+    <type>Picklist</type>
+    <required>false</required>
+    <valueSet>
+        <restricted>false</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value><fullName>ajuste</fullName><default>false</default><label>Ajusté</label></value>
+            <value><fullName>droit</fullName><default>false</default><label>Droit</label></value>
+            <value><fullName>ample</fullName><default>false</default><label>Ample</label></value>
+            <value><fullName>confort</fullName><default>false</default><label>Confort</label></value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Preference_Style__c</fullName>
+    <label>Style Keywords</label>
+    <type>LongTextArea</type>
+    <length>3000</length>
+    <visibleLines>3</visibleLines>
+    <description>Comma-separated style keywords (e.g. chic, elegant, decontracte, romantique)</description>
+</CustomField>
